@@ -4,7 +4,7 @@ TetrisLab is the experimental application for a research project on the **Differ
 
 Participants played a short game of Tetris while receiving one of three notification conditions, and answered questionnaires on media multitasking before and flow after.
 
-> **Status: decommissioned (December 2026).** Data collection has finished and the hosted study (tetrislab.study) is offline. This repository is kept as a record of the application.
+> **Status: decommissioned (December 2026).** Data collection has finished and the hosted study is offline. This repository is kept as a record of the application.
 
 ![Welcome page](docs/screenshots/01-home.png)
 
@@ -52,9 +52,7 @@ Each participant is randomly assigned one condition (or a specific one with `?va
 | App | Next.js 15 (App Router), React 19, TypeScript |
 | UI | MUI 6 and Toolpad, Sass |
 | Data | Supabase (Postgres): one row per participant in the `participants` table, written by a server action on the Finish step |
-| Monitoring | Sentry |
 | Tests | Cypress end-to-end tests for the control flow and both notification variants |
-| Hosting (while live) | Vercel, at tetrislab.study |
 
 `scripts/` holds the data-preparation script that turns a CSV export of the `participants` table into analysis-ready CSV and JSON (see `scripts/README.md`).
 
